@@ -37,11 +37,11 @@ U okviru projekta primijenjeni su sljedeći koncepti:
 - Grafički korisnički interfejs (GUI) – izrada interaktivnog okruženja pomoću Java Swing biblioteke.
 - Rad s bazom podataka – povezivanje, slanje upita i obrada podataka iz MongoDB baze.
 - Obrada izuzetaka (Exception Handling) – prepoznavanje i obrada grešaka tokom rada aplikacije.
-- Validacija podataka – provjera korisničkog unosa prije pohranjivanja podataka.
-Struktura projekta
-Student/
 
-│
+  
+
+Struktura projekta
+
 ├── src/
 │   ├── Main.java
 │   │
@@ -63,7 +63,10 @@ Student/
 │   └── bson-4.11.3.jar
 │
 └── README.md
+
+
 Konfiguracija baze podataka
+
 Aplikacija koristi lokalnu MongoDB instancu.
 
 Connection String: mongodb://localhost:27017
