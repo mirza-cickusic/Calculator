@@ -100,8 +100,9 @@ Ograničenja programa
 Projekat predstavlja desktop aplikaciju edukativnog karaktera namijenjenu demonstraciji rada s Java programskim jezikom, grafičkim korisničkim interfejsom i MongoDB bazom podataka.
 
 Aplikacija koristi lokalnu MongoDB instancu i trenutno nije namijenjena istovremenom radu više korisnika putem mreže. Također ne sadrži sistem korisničkih naloga i naprednu kontrolu pristupa.
-Autor
-Mirza Čičkušić
+
+Student: Mirza Čičkušić
+Broj indeksa> I-0430/26
 
 Student računarstva i informatike
 IPI Akademija Tuzla
